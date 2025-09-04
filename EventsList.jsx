@@ -1,0 +1,9 @@
+import React,{useEffect,useMemo,useState} from 'react'
+import api from '../api/axios'
+import { Link } from 'react-router-dom'
+export default function EventsList(){
+  const[events,setEvents]=useState([]);const[q,setQ]=useState('');const[status,setStatus]=useState('upcoming')
+  useEffect(()=>{api.get('/events',{params:{q,status}}).then(r=>setEvents(r.data))},[q,status])
+  const soon=useMemo(()=>{const now=Date.now();return events.filter(e=>new Date(e.date).getTime()-now<48*3600*1000&&new Date(e.date)>new Date())},[events])
+  return <div className='space-y-6'>{soon.length>0&&(<div className='card border-l-4 border-blue-600'><p className='font-semibold'>Upcoming soon</p><p className='text-sm text-gray-600'>{soon.length} event(s) are happening within 48 hours.</p></div>)}<div className='flex gap-2 items-center'><input className='input' placeholder='Search...' value={q} onChange={e=>setQ(e.target.value)}/><select className='input' value={status} onChange={e=>setStatus(e.target.value)}><option value=''>All</option><option value='upcoming'>Upcoming</option><option value='active'>Active (24h)</option><option value='closed'>Closed</option></select></div><div className='grid grid-cols-1 md:grid-cols-2 gap-4'>{events.map(ev=>(<div key={ev._id} className='card'><h3 className='text-xl font-semibold'>{ev.title}</h3><p className='text-gray-600'>{new Date(ev.date).toLocaleString()}</p><p className='text-gray-600'>{ev.venue}</p><p className='mt-2 font-bold'>${ev.price}</p><div className='mt-3 flex justify-between items-center'><span className='text-sm text-gray-500'>Seats: {ev.seatsTotal-(ev.reservedSeats?.length||0)} / {ev.seatsTotal}</span><Link className='btn' to={`/events/${ev._id}`}>Details</Link></div></div>))}</div></div>
+}

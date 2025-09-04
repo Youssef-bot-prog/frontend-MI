@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.btn{ @apply px-4 py-2 rounded-xl shadow bg-blue-600 text-white hover:bg-blue-700 disabled:opacity-60 }
+.card{ @apply bg-white rounded-2xl shadow p-4 }
+.input{ @apply border rounded-xl px-3 py-2 w-full }
+.link{ @apply text-blue-600 hover:underline }
+.grid-seat{ @apply w-8 h-8 rounded-md flex items-center justify-center border }
+.modal{ @apply fixed inset-0 flex items-center justify-center bg-black/50 }
+.modal-panel{ @apply bg-white rounded-2xl shadow p-6 w-full max-w-md }

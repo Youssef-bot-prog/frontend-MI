@@ -1,0 +1,105 @@
+[{
+  "_id": {
+    "$oid": "68b9f17e5f9f61821702db08"
+  },
+  "name": "Admin",
+  "email": "admin@eventx.io",
+  "password": "$2a$10$q7jwpM4h/l0GoqkC6AYsXuATRKuNSpmm1H3DR3.hZ1s2ekt6F6Qe.",
+  "role": "admin",
+  "gender": "other",
+  "interests": [],
+  "createdAt": {
+    "$date": "2025-09-04T20:07:26.528Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-04T20:07:26.528Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b9f17e5f9f61821702db0b"
+  },
+  "name": "Omar Ali",
+  "email": "omar@example.com",
+  "password": "User@123",
+  "role": "user",
+  "age": 23,
+  "gender": "male",
+  "interests": [
+    "music",
+    "tech"
+  ],
+  "location": "Cairo",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-04T20:07:26.600Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-04T20:07:26.600Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b9f17e5f9f61821702db0c"
+  },
+  "name": "Sara Nabil",
+  "email": "sara@example.com",
+  "password": "User@123",
+  "role": "user",
+  "age": 29,
+  "gender": "female",
+  "interests": [
+    "art",
+    "travel"
+  ],
+  "location": "Giza",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-04T20:07:26.600Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-04T20:07:26.600Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b9f17e5f9f61821702db0d"
+  },
+  "name": "Laila Hassan",
+  "email": "laila@example.com",
+  "password": "User@123",
+  "role": "user",
+  "age": 35,
+  "gender": "female",
+  "interests": [
+    "sports",
+    "food"
+  ],
+  "location": "Alexandria",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-04T20:07:26.600Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-04T20:07:26.600Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b9f21c9381efb805963b85"
+  },
+  "name": "eslam ",
+  "email": "esss@gmail.com",
+  "password": "$2a$10$odl0wj6Opkioi3WTqhXtU.r6x998SYwnn/2JnvXan8jQhWX09Ul7e",
+  "role": "user",
+  "gender": "other",
+  "interests": [],
+  "createdAt": {
+    "$date": "2025-09-04T20:10:04.276Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-04T20:10:04.276Z"
+  },
+  "__v": 0
+}]

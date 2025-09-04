@@ -1,0 +1,77 @@
+[{
+  "_id": {
+    "$oid": "68b9f17e5f9f61821702db0f"
+  },
+  "title": "Tech Summit 2025",
+  "description": "Annual tech conference",
+  "date": {
+    "$date": "2025-09-11T20:07:26.605Z"
+  },
+  "venue": "Nile Convention Center",
+  "price": 150,
+  "seatsRows": 8,
+  "seatsCols": 12,
+  "seatsTotal": 96,
+  "reservedSeats": [
+    "A1",
+    "A2"
+  ],
+  "popularity": 0,
+  "__v": 2,
+  "createdAt": {
+    "$date": "2025-09-04T20:07:26.606Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-04T20:07:26.634Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b9f17e5f9f61821702db10"
+  },
+  "title": "Jazz Night",
+  "description": "Live jazz night",
+  "date": {
+    "$date": "2025-09-06T20:07:26.605Z"
+  },
+  "venue": "Downtown Theater",
+  "price": 80,
+  "seatsRows": 10,
+  "seatsCols": 10,
+  "seatsTotal": 100,
+  "reservedSeats": [
+    "B4"
+  ],
+  "popularity": 0,
+  "__v": 1,
+  "createdAt": {
+    "$date": "2025-09-04T20:07:26.606Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-04T20:07:26.644Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b9f17e5f9f61821702db11"
+  },
+  "title": "Startup Pitch Day",
+  "description": "Pitch to investors",
+  "date": {
+    "$date": "2025-10-04T20:07:26.605Z"
+  },
+  "venue": "Smart Village",
+  "price": 50,
+  "seatsRows": 6,
+  "seatsCols": 10,
+  "seatsTotal": 60,
+  "reservedSeats": [],
+  "popularity": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-04T20:07:26.606Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-04T20:07:26.606Z"
+  }
+}]
